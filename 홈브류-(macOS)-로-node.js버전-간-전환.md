@@ -69,3 +69,8 @@ $ nvm ls-remote
 터미널로 하여 touch 명령어를 사용하셔도 되고, 코드 편집기를 이용하여 파일 생성을 하셔도 됩니다.
 
 .nvrmc 파일을 생성하고 버전을 명시한 후 저장하시면 됩니다.
+
+# 참고 링크
+홈브루 및 여러 프레임웤 소개: https://guseowhtjs.tistory.com/entry/NodeJS-%EB%B0%8F-NPM%EC%9D%84-%EB%8B%A4%EC%9D%8C-%EB%B2%84%EC%A0%84%EC%9C%BC%EB%A1%9C-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8%ED%95%98%EB%A0%A4%EB%A9%B4-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%B4%EC%95%BC-%ED%95%A9%EB%8B%88%EA%B9%8C-1
+nvm으로 노드버전 쉽게 변경 : https://hyeok999.github.io/2020/06/02/NVM/
+nvm설치중 오류 : https://velog.io/@habasa/TIL-nvm-node.js-%EC%84%A4%EC%B9%98
