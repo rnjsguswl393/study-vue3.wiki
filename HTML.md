@@ -3,3 +3,6 @@
 - for 속성으로 input요소의 id값 지정=물리적으로 떨어져있어도 동작함.
   for 속성 사용 안할 시, label로 전체를 묶어야함
 - https://dasima.xyz/html-label/
+
+## input-checkbox 태그
+- true-value/fasle-value 사용해서 true,fasle 값 지정가능
