@@ -9,9 +9,9 @@ props: ['modelValue'],
 emits: ['update:modelValue']
 
 부모 컴포넌트
-`<LabelInput
+<LabelInput
 	:model-value="username"
 	@update:model-value="value => (username = value)"
-></LabelInput>`
+></LabelInput>
 `==`
 `<LabelInput v-model="username"></LabelInput>`
