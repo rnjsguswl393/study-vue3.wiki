@@ -9,6 +9,10 @@ props: ['modelValue'],
 
 emits: ['update:modelValue']
 
+자식 컴포넌트
+
+`<input :value="modelValue" @input="event => $emit('update:modelValue', event.target.value)" type="text">`
+
 부모 컴포넌트 
 
 `<LabelInput :model-value="username" @update:model-value="value => (username = value)"></LabelInput>`
