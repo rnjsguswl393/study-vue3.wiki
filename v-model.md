@@ -25,3 +25,5 @@ emits: ['update:modelValue']
 inheritAttrs: fasle = 부모에서 전달한 이벤트 상속 안되게
 
 -> $attrs사용해서 지정된 곳에 바인딩 가능
+
+context.attrs 
