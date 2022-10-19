@@ -20,3 +20,6 @@ emits: ['update:modelValue']
 `==`
 
 `<LabelInput v-model="username"></LabelInput>`
+
+## non-props
+$attrs사용
